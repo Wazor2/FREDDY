@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+.env
+venv/
+.venv/
+models/
+screenshots/
+*.png
+*.jpg
+*.jpeg
+*.mp4
+*.log
